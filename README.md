@@ -4,7 +4,7 @@
 
 Welkom op mijn Github pagina! Ik ben een student aan het **Bit Academy** in Groningen, Nederland. Ik ben opgegroeid in het dorp genaamd Ten Boer.
 
-Op deze pagina vind je informatie over mij onder andere **[hobbies](#hobbies)**, **[achtergrond](#achtergrond)**, mijn **[skills](#skills)** en **[connecties](#connect-met-mij)**. Dus als je daar in geinteresseerd bent lees zeker verder!
+Op deze pagina vind je informatie over mij onder andere **[hobbies](#hobbies)**, **[achtergrond](#achtergrond)**, **[skills](#skills)** en **[connecties](#connect-met-mij)**. Dus als je daar in geinteresseerd bent lees zeker verder!
 
 ## Hobbies
 
