@@ -1,4 +1,4 @@
-# Hey 🤚, Mijn naam is Kenji Kapteijn
+# Hoi, Mijn naam is Kenji Kapteijn
 
 ## Introductie
 
